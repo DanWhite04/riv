@@ -1,0 +1,14 @@
+river mountain_stream flow 5 L/s after 1 mm;
+river valley_creek flow 8 L/s after 1 mm;
+river spring_river flow 12 L/s after 1 mm;
+
+dam upper_dam;
+dam lower_dam;
+
+mountain_stream -> upper_dam;
+valley_creek -> upper_dam;
+
+combine main_branch from upper_dam, spring_river;
+main_branch -> lower_dam;
+
+output main_branch;

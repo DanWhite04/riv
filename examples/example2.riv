@@ -1,0 +1,15 @@
+river googong flow 10 L/s after 1 mm;
+river jerrabombarra flow 8 L/s after 1 mm;
+river upper_molongolo flow 12 L/s after 1 mm;
+
+dam dam1;
+dam dam2;
+
+googong -> dam1;
+dam1 -> queanbeyan;
+
+combine central_molongolo from queanbeyan, upper_molongolo, jerrabombarra;
+central_molongolo -> dam2;
+dam2 -> lower_molongolo;
+
+output lower_molongolo;

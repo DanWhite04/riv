@@ -1,0 +1,8 @@
+
+river source flow 15 L/s after 1 mm;
+dam reservoir;
+
+source -> reservoir;
+reservoir -> outlet;
+
+output outlet;
